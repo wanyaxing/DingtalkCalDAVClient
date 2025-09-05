@@ -1,0 +1,2 @@
+# DingtalkCalDAVClient
+简易版钉钉的CalDAV客户端，仅测试了钉钉日程的兼容性
